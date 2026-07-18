@@ -31,13 +31,12 @@ A simple Weather App built using HTML, CSS and JavaScript using the WeatherAPI.
 Weather2/
 │── assets/
 │    └── images/
-│         └── weather-app.png
+│         └── weather-app.jpeg
 │── index.html
 │── index.js
 │── style.css
 │── README.md
 ```
-
 ## 👨‍💻 Author
 
 **Prashant Verma**
