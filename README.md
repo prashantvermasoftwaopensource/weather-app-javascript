@@ -1,8 +1,12 @@
 # 🌤 Weather App
 
-A simple Weather App built using **HTML, CSS, JavaScript, and WeatherAPI**.
+A simple Weather App built using HTML, CSS and JavaScript using the WeatherAPI.
 
-## 🚀 Features
+## 📸 Screenshot
+
+![Weather App](assets/images/weather-app.png)
+
+## ✨ Features
 
 - Search weather by city
 - Displays temperature
@@ -10,8 +14,8 @@ A simple Weather App built using **HTML, CSS, JavaScript, and WeatherAPI**.
 - Displays wind speed
 - Shows weather condition
 - Weather icons
-- Error handling for invalid cities
-- Loading state while fetching data
+- Error handling
+- Loading state
 - Enter key support
 
 ## 🛠 Technologies Used
@@ -23,11 +27,15 @@ A simple Weather App built using **HTML, CSS, JavaScript, and WeatherAPI**.
 
 ## 📂 Project Structure
 
-```
-Weather-App/
+```text
+Weather2/
+│── assets/
+│    └── images/
+│         └── weather-app.png
 │── index.html
-│── style.css
 │── index.js
+│── style.css
+│── README.md
 ```
 
 ## 👨‍💻 Author
